@@ -1,0 +1,68 @@
+{
+  "edgeClearanceMm": 10,
+  "pieceClearanceMm": 12,
+  "topClearanceMm": 8,
+  "shelves": [
+    {
+      "id": "lower",
+      "widthMm": 320,
+      "depthMm": 270,
+      "heightMm": 165
+    },
+    {
+      "id": "upper",
+      "widthMm": 320,
+      "depthMm": 270,
+      "heightMm": 120
+    }
+  ],
+  "pieces": [
+    {
+      "id": "cup",
+      "widthMm": 90,
+      "depthMm": 65,
+      "heightMm": 95
+    },
+    {
+      "id": "vase",
+      "widthMm": 82,
+      "depthMm": 50,
+      "heightMm": 158
+    },
+    {
+      "id": "plate",
+      "widthMm": 160,
+      "depthMm": 145,
+      "heightMm": 40
+    },
+    {
+      "id": "tile",
+      "widthMm": 65,
+      "depthMm": 65,
+      "heightMm": 10
+    }
+  ],
+  "placements": [
+    {
+      "shelf": "lower",
+      "piece": "cup",
+      "xMm": 16,
+      "yMm": 18,
+      "quarterTurns": 0
+    },
+    {
+      "shelf": "lower",
+      "piece": "vase",
+      "xMm": 110,
+      "yMm": 18,
+      "quarterTurns": 1
+    },
+    {
+      "shelf": "lower",
+      "piece": "plate",
+      "xMm": 180,
+      "yMm": 60,
+      "quarterTurns": 0
+    }
+  ]
+}
